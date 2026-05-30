@@ -1,0 +1,22 @@
+server:
+  port: 8002  # 启动端口
+spring:
+  application:
+    name: product-service  #服务名称
+  zipkin:
+    base-url: http://127.0.0.1:9411  # Zipkin服务端地址
+    sender:
+      type: rabbit  #请求方式
+  sleuth:
+    sampler:
+      probability: 1.0  #采样率
+
+  cloud:
+    nacos:
+      discovery:
+        server‐addr:  127.0.0.1:8848  #Nacos服务端地址
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
